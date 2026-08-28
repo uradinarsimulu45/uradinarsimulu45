@@ -109,6 +109,15 @@ ML-based recommendation system that suggests suitable fertilizers based on crop 
 </td>
 <td width="50%" valign="top">
 
+**Credit Risk Prediction**
+
+Machine learning system that predicts credit risk by training and comparing Logistic Regression and XGBoost models, deployed as a Streamlit web app for real-time risk assessment.
+
+`Python` `Scikit-Learn` `XGBoost` `Pandas` `Streamlit`
+
+<a href="https://github.com/uradinarsimulu45/credit-risk-platform"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://credit-risk-platform1.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
+
 </td>
 </tr>
 </table>

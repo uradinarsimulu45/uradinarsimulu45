@@ -142,7 +142,7 @@ Machine learning system that predicts credit risk by training and comparing Logi
 - Generative AI Foundations Certificate — UpGrad, in collaboration with Microsoft
 - National Level Hackathon on Web Development Using AI Tools — Participant
 - Code League Coding Competition (SITS) — Participant
-- Python Programming Certification — SVNAPRO
+- Python Programming Certification — MICROSOFT
 - Machine Learning Project Certification — SVNAPRO
 
 <br/>

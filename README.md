@@ -1,168 +1,227 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Uradi+Narsimulu;AI%2FML+Engineer+in+the+Making;Python+%7C+Machine+Learning+%7C+Deep+Learning;Building+Intelligent+Systems" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=200&section=header&text=Uradi%20Narsimulu&fontSize=50&fontColor=ffffff" width="100%"/>
 
-**Machine Learning · Deep Learning · Agentic AI**
+<br/>
 
-<p>
-  <a href="https://linkedin.com/in/uradi-narsimulu45"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:uradinarsimulu45@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/uradinarsimulu45"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<img src="https://img.shields.io/badge/B.Tech%20CSE-AI%20%26%20ML%20Focus-4c1d95?style=flat-square&logo=bookstack&logoColor=white"/>
+<img src="https://img.shields.io/badge/Siddhartha%20Institute%20of%20Technology%20and%20Sciences-5b21b6?style=flat-square&logo=academia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-6d28d9?style=flat-square&logo=googlemaps&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/uradi-narsimulu45"><img src="https://img.shields.io/badge/LinkedIn-Connect-4338ca?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:uradinarsimulu45@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-6d28d9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/uradinarsimulu45"><img src="https://img.shields.io/badge/GitHub-Follow-1e1b4b?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=uradinarsimulu45&color=7c3aed&style=flat-square&label=Profile+Views"/>
+<a href="https://github.com/uradinarsimulu45?tab=followers"><img src="https://img.shields.io/github/followers/uradinarsimulu45?style=flat-square&color=6d28d9&labelColor=1e1b4b&label=Followers"/></a>
 
 </div>
 
-<br/>
+---
 
-## About Me
+## About
 
-- Computer Science undergraduate (B.Tech, CGPA 8.2/10.0) at Siddhartha Institute of Technology and Sciences, Hyderabad
-- Focused on building applied projects across classical machine learning, deep learning, and agentic AI / RAG systems
-- Currently developing an agentic multi-modal RAG system (OmniBrain) and strengthening core Data Structures & Algorithms
-- Seeking Software Developer, Python Developer, or AI/ML Engineer internship opportunities
-- Based in Hyderabad, Telangana, India
+I am an **AI & Machine Learning engineer in training**, pursuing a B.Tech in Computer Science and Engineering (CGPA 8.2/10.0) at Siddhartha Institute of Technology and Sciences, Hyderabad.
 
-<br/>
+My work focuses on **applied machine learning** and **agentic AI**. I build predictive models, deep learning classifiers, and retrieval-augmented generation pipelines, and I deploy them as working applications people can try.
+
+- **Machine Learning** — Classical models for recommendation and risk prediction with Scikit-Learn and XGBoost
+- **Deep Learning** — Medical image classification with TensorFlow, Keras, and MobileNetV2
+- **Agentic AI / RAG** — Document understanding with LangGraph, embeddings, and vector search
+- **Deployment** — Interactive Streamlit apps and FastAPI backends
+
+**Open To:** Software Developer roles · Python Developer roles · AI/ML Engineer internships
+
+---
 
 ## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,mysql,git,github,vscode&theme=dark" />
+### Languages & Databases
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" />
 
-<br/><br/>
+### AI, Data & ML
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv,pandas,numpy&theme=dark" />
+<br/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-5b21b6?style=flat-square"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-6d28d9?style=flat-square"/>
+<img src="https://img.shields.io/badge/FAISS-4c1d95?style=flat-square&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+### Backend & Apps
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" />
+<br/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+### Tooling
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=uradinarsimulu45&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uradinarsimulu45&layout=compact&theme=tokyonight&hide_border=true" width="30%" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=uradinarsimulu45&theme=tokyonight&hide_border=true" width="60%" />
-
-</div>
-
-<br/>
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**OmniBrain — Agentic Multi-Modal RAG**
-
-Agentic, multi-modal Retrieval-Augmented Generation system that understands and answers questions from complex documents containing text, images, and tables — combining semantic search, document parsing, and LangGraph-based agent orchestration.
-
-`Python` `FastAPI` `LangChain` `LangGraph` `FAISS` `Qdrant` `PyMuPDF`
-
-<a href="https://github.com/uradinarsimulu45/OmniBrain1"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**AI-Based Brain Tumor Detection**
-
-Deep learning system that classifies brain MRI scans as tumor / no-tumor using a MobileNetV2-based model, wrapped in a Streamlit app for real-time image upload and prediction. 85% accuracy on the test set.
-
-`Python` `TensorFlow` `Keras` `MobileNetV2` `OpenCV` `Streamlit`
-
-<a href="https://github.com/uradinarsimulu45/AI_Based_Brain_Tumor_Detection"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://ai-based-brain-tumor-detection.streamlit.app"><img src="https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Fertilizer Recommendation Engine**
-
-ML-based recommendation system that suggests suitable fertilizers based on crop and soil parameters, using a Decision Tree / Random Forest classifier. 95% accuracy on the test dataset.
-
-`Python` `Pandas` `NumPy` `Scikit-Learn` `Streamlit`
-
-<a href="https://github.com/uradinarsimulu45/FertilizerRecommender"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://ferti-recommend.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**Credit Risk Prediction**
-
-Machine learning system that predicts credit risk by training and comparing Logistic Regression and XGBoost models, deployed as a Streamlit web app for real-time risk assessment.
-
-`Python` `Scikit-Learn` `XGBoost` `Pandas` `Streamlit`
-
-<a href="https://github.com/uradinarsimulu45/credit-risk-platform"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://credit-risk-platform1.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## Currently Learning
-
-<div align="center">
-
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-6C63FF?style=for-the-badge)
-![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-4B8BBE?style=for-the-badge)
-![System Design](https://img.shields.io/badge/System%20Design-00A67E?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-EF2D5E?style=for-the-badge)
-
-</div>
-
-<br/>
-
-## Certifications & Achievements
-
-- Generative AI Foundations Certificate — UpGrad, in collaboration with Microsoft
-- National Level Hackathon on Web Development Using AI Tools — Participant
-- Code League Coding Competition (SITS) — Participant
-- Python Programming Certification — MICROSOFT
-- Machine Learning Project Certification — SVNAPRO
-
-<br/>
-
-## Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/uradi-narsimulu45"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:uradinarsimulu45@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/uradinarsimulu45"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</div>
-
-<br/>
-
-<div align="center">
 
 ---
 
-**Building intelligent systems, one project at a time.**
+## AI / ML Focus Areas
+
+| Domain | Hands-on work |
+|:--|:--|
+| **Retrieval-Augmented Generation** | OmniBrain: PDF processing, chunking, embeddings, and semantic search with FAISS |
+| **Agentic Workflows** | LangGraph-based orchestration of retrieval and answer generation |
+| **Deep Learning** | MobileNetV2 transfer learning for MRI tumor classification |
+| **Classical ML** | Random Forest fertilizer recommendation; Logistic Regression vs XGBoost for credit risk |
+| **Computer Vision** | Image preprocessing with OpenCV for medical imaging |
+| **Model Deployment** | Streamlit apps for real-time prediction |
+
+---
+
+## Featured Projects
+
+<details open>
+<summary><b>OmniBrain — Agentic Multi-Modal RAG</b></summary>
+
+<br/>
+
+An **agentic, multi-modal Retrieval-Augmented Generation** system built to understand and answer questions from complex documents containing text, images, and tables.
+
+| Attribute | Details |
+|:--|:--|
+| **Stack** | Python · FastAPI · LangChain · LangGraph · FAISS · Qdrant · PyMuPDF |
+| **Pipeline** | PDF upload → chunking → Sentence Transformers embeddings → semantic search → LLM answer |
+| **Multi-modal** | PDF image extraction; designed for text, image, and table understanding |
+| **Orchestration** | Agent-based workflow with LangGraph |
+| **Roadmap** | Text-to-SQL agent and Vision agent |
+| **Repository** | [OmniBrain1](https://github.com/uradinarsimulu45/OmniBrain1) |
+
+</details>
+
+<details>
+<summary><b>AI-Based Brain Tumor Detection</b></summary>
+
+<br/>
+
+A deep learning system that classifies brain MRI scans as **tumor or no-tumor**, deployed as a web app for real-time prediction.
+
+| Attribute | Details |
+|:--|:--|
+| **Stack** | Python · TensorFlow · Keras · MobileNetV2 · OpenCV · Streamlit |
+| **Model** | MobileNetV2-based binary image classifier |
+| **Performance** | 85% accuracy on the test set |
+| **Interface** | Streamlit app with image upload and instant prediction |
+| **Repository** | [AI_Based_Brain_Tumor_Detection](https://github.com/uradinarsimulu45/AI_Based_Brain_Tumor_Detection) |
+| **Live Demo** | [ai-based-brain-tumor-detection.streamlit.app](https://ai-based-brain-tumor-detection.streamlit.app) |
+
+</details>
+
+<details>
+<summary><b>Fertilizer Recommendation Engine</b></summary>
+
+<br/>
+
+A machine learning system that recommends a suitable fertilizer from **crop and soil parameters**.
+
+| Attribute | Details |
+|:--|:--|
+| **Stack** | Python · Pandas · NumPy · Scikit-Learn · Streamlit |
+| **Model** | Decision Tree / Random Forest classifier |
+| **Performance** | 95% accuracy on the test dataset |
+| **Interface** | Streamlit web app |
+| **Repository** | [FertilizerRecommender](https://github.com/uradinarsimulu45/FertilizerRecommender) |
+| **Live Demo** | [ferti-recommend.streamlit.app](https://ferti-recommend.streamlit.app/) |
+
+</details>
+
+<details>
+<summary><b>Credit Risk Prediction</b></summary>
+
+<br/>
+
+A machine learning platform that predicts **credit risk** by training and comparing two models.
+
+| Attribute | Details |
+|:--|:--|
+| **Stack** | Python · Scikit-Learn · XGBoost · Pandas · Streamlit |
+| **Models** | Logistic Regression and XGBoost, compared |
+| **Interface** | Streamlit web app for risk assessment |
+| **Repository** | [credit-risk-platform](https://github.com/uradinarsimulu45/credit-risk-platform) |
+| **Live Demo** | [credit-risk-platform1.streamlit.app](https://credit-risk-platform1.streamlit.app/) |
+
+</details>
+
+---
+
+## Certifications & Achievements
+
+<div align="center">
+
+| Recognition | Details |
+|:--|:--|
+| **Generative AI Foundations** | Certificate from UpGrad, in collaboration with Microsoft |
+| **Python Programming** | Certification from SVNAPRO |
+| **Machine Learning Project** | Certification from SVNAPRO |
+| **National Level Hackathon** | Participant, Web Development Using AI Tools |
+| **Code League** | Participant, coding competition at SITS |
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=uradinarsimulu45&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&ring_color=7c3aed&count_private=true"/>
+<img height="180" src="https://streak-stats.demolab.com?user=uradinarsimulu45&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c4b5fd&dates=8b949e&stroke=4c1d95&currStreakNum=ffffff&sideNums=ffffff"/>
+
+<br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uradinarsimulu45&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9"/>
+
+</div>
+
+---
+
+## Current Focus
+
+```yaml
+learning:
+  - Data Structures & Algorithms
+  - System Design
+  - Agentic AI Architectures
+
+building:
+  - OmniBrain: agentic multi-modal RAG system
+  - Applied ML projects with live deployments
+
+open_to:
+  - Software Developer roles
+  - Python Developer roles
+  - AI / ML Engineering internships
+```
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="mailto:uradinarsimulu45@gmail.com"><img src="https://img.shields.io/badge/Gmail-uradinarsimulu45%40gmail.com-6d28d9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/uradi-narsimulu45"><img src="https://img.shields.io/badge/LinkedIn-Uradi%20Narsimulu-4338ca?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/uradinarsimulu45"><img src="https://img.shields.io/badge/GitHub-uradinarsimulu45-1e1b4b?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</div>
+
+---
+
+<div align="center">
+
+*"Building intelligent systems, one project at a time."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:1e1b4b&height=120&section=footer" width="100%"/>
 
 </div>

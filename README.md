@@ -97,6 +97,7 @@ An **agentic, multi-modal Retrieval-Augmented Generation** system built to under
 | **Orchestration** | Agent-based workflow with LangGraph |
 | **Roadmap** | Text-to-SQL agent and Vision agent |
 | **Repository** | [OmniBrain1](https://github.com/uradinarsimulu45/OmniBrain1) |
+| **Live Demo** | [omnibrain1 ∙ main ∙ OmniBrain-main/streamlit_app.py](https://omnibrain1.streamlit.app/) |
 
 </details>
 

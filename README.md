@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=200&section=header&text=Uradi%20Narsimulu&fontSize=50&fontColor=ffffff" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=200&section=header&text=Uradi%20Narsimulu&fontSize=50&fontColor=ffffff&fontFamily=Roboto" width="100%"/>
 <br/>
 
 <img src="https://img.shields.io/badge/B.Tech%20CSE-AI%20%26%20ML%20Focus-4c1d95?style=flat-square&logo=bookstack&logoColor=white"/>

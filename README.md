@@ -27,10 +27,11 @@
 
 I am an **AI & Machine Learning engineer in training**, pursuing a B.Tech in Computer Science and Engineering (CGPA 8.2/10.0) at Siddhartha Institute of Technology and Sciences, Hyderabad.
 
-My work focuses on **applied machine learning** and **agentic AI**. I build predictive models, deep learning classifiers, and retrieval-augmented generation pipelines, and I deploy them as working applications people can try.
+My work focuses on **applied machine learning**, **privacy-preserving AI**, and **agentic AI**. I build predictive models, deep learning systems, federated learning pipelines, and retrieval-augmented generation applications, and I deploy them as working apps people can try.
 
 - **Machine Learning** — Classical models for recommendation and risk prediction with Scikit-Learn and XGBoost
-- **Deep Learning** — Medical image classification with TensorFlow, Keras, and MobileNetV2
+- **Deep Learning** — Medical imaging with TensorFlow, Keras, PyTorch, MONAI, and MobileNetV2
+- **Federated Learning** — Privacy-preserving training across simulated hospitals with Flower, TLS, encryption, and differential privacy
 - **Agentic AI / RAG** — Document understanding with LangGraph, embeddings, and vector search
 - **Deployment** — Interactive Streamlit apps and FastAPI backends
 
@@ -43,20 +44,27 @@ My work focuses on **applied machine learning** and **agentic AI**. I build pred
 <div align="center">
 
 ### Languages & Databases
-<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,mysql&theme=dark" />
 
 ### AI, Data & ML
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv,pandas,numpy&theme=dark" />
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv,pandas,numpy&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/MONAI-5b21b6?style=flat-square"/>
 <img src="https://img.shields.io/badge/XGBoost-5b21b6?style=flat-square"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-6d28d9?style=flat-square"/>
 <img src="https://img.shields.io/badge/FAISS-4c1d95?style=flat-square&logo=meta&logoColor=white"/>
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
 
+### Federated Learning & Privacy
+<img src="https://img.shields.io/badge/Flower-FedAvg-6d28d9?style=flat-square"/>
+<img src="https://img.shields.io/badge/TenSEAL-CKKS-4c1d95?style=flat-square"/>
+<img src="https://img.shields.io/badge/Differential%20Privacy-5b21b6?style=flat-square"/>
+<img src="https://img.shields.io/badge/gRPC-TLS-4338ca?style=flat-square"/>
+
 ### Backend & Apps
-<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,react,vite&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 
@@ -71,9 +79,10 @@ My work focuses on **applied machine learning** and **agentic AI**. I build pred
 
 | Domain | Hands-on work |
 |:--|:--|
+| **Federated Learning** | FedMed: 3D U-Net trained across three simulated hospitals with Flower FedAvg, TLS, weight encryption, and differential privacy |
 | **Retrieval-Augmented Generation** | OmniBrain: PDF processing, chunking, embeddings, and semantic search with FAISS |
 | **Agentic Workflows** | LangGraph-based orchestration of retrieval and answer generation |
-| **Deep Learning** | MobileNetV2 transfer learning for MRI tumor classification |
+| **Deep Learning** | MobileNetV2 transfer learning for MRI tumor classification; 3D U-Net segmentation with MONAI |
 | **Classical ML** | Random Forest fertilizer recommendation; Logistic Regression vs XGBoost for credit risk |
 | **Computer Vision** | Image preprocessing with OpenCV for medical imaging |
 | **Model Deployment** | Streamlit apps for real-time prediction |
@@ -83,6 +92,29 @@ My work focuses on **applied machine learning** and **agentic AI**. I build pred
 ## Featured Projects
 
 <details open>
+<summary><b>FedMed — Federated Learning for Brain Tumor Segmentation</b></summary>
+
+<br/>
+
+A privacy-preserving system that trains a **3D brain tumor segmentation model with federated learning**. Three simulated hospitals each train on their own private MRI scans, and only model weights are shared with the central server, so the scans never leave a hospital.
+
+| Attribute | Details |
+|:--|:--|
+| **Stack** | Python · PyTorch · MONAI · Flower · FastAPI · React · Vite · Recharts · Streamlit |
+| **Task** | 3D segmentation from 4 MRI modalities (FLAIR, T1, T1gd, T2) into whole tumor, tumor core, and enhancing tumor |
+| **Federated setup** | 3 simulated hospitals, each training a 3D U-Net locally; server aggregates weights with FedAvg |
+| **Security & privacy** | gRPC with TLS, optional CKKS homomorphic encryption of weights (TenSEAL), differential privacy (clipping and Gaussian noise) |
+| **Data** | Medical Segmentation Decathlon Task01 BrainTumour (BraTS-derived) |
+| **Results** | Federated mean Dice 0.237 vs 0.329 for the centralized baseline (about 72%); training continued when one hospital dropped out |
+| **Scale** | Small CPU-scale demo (60 cases, 64³ patches), so Dice is below published BraTS results |
+| **Dashboard** | React live-metrics dashboard over FastAPI WebSocket |
+| **Repository** | [fedmed](https://github.com/uradinarsimulu45/fedmed) |
+| **Live Demo** | [fedmed.streamlit.app](https://fedmed.streamlit.app/) |
+
+
+</details>
+
+<details>
 <summary><b>OmniBrain — Agentic Multi-Modal RAG</b></summary>
 
 <br/>
@@ -97,7 +129,7 @@ An **agentic, multi-modal Retrieval-Augmented Generation** system built to under
 | **Orchestration** | Agent-based workflow with LangGraph |
 | **Roadmap** | Text-to-SQL agent and Vision agent |
 | **Repository** | [OmniBrain1](https://github.com/uradinarsimulu45/OmniBrain1) |
-| **Live Demo** | [omnibrain1 ∙ main ∙ OmniBrain-main/streamlit_app.py](https://omnibrain1.streamlit.app/) |
+| **Live Demo** | [omnibrain1.streamlit.app](https://omnibrain1.streamlit.app/) |
 
 </details>
 
@@ -196,8 +228,8 @@ learning:
   - Agentic AI Architectures
 
 building:
+  - FedMed: privacy-preserving federated learning for medical imaging
   - OmniBrain: agentic multi-modal RAG system
-  - Applied ML projects with live deployments
 
 open_to:
   - Software Developer roles

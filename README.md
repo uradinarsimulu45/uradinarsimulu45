@@ -155,7 +155,7 @@ A deep learning system that classifies brain MRI scans as **tumor or no-tumor**,
 
 <br/>
 
-A machine learning system that recommends a suitable fertilizer from **crop and soil parameters**.
+A machine learning system that recommend a suitable fertilizer from **crop and soil parameters**.
 
 | Attribute | Details |
 |:--|:--|
